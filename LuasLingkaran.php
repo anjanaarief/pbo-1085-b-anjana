@@ -26,5 +26,3 @@ class LuasLingkaran {
         echo "udah ah cape";
     }
 }
-
-//pertemuan5
